@@ -1,0 +1,163 @@
+:root {
+    --blue-gradient: linear-gradient(180deg, #0400f8 0%, #0086c4 100%);
+    --expedia-blue: #004ab3;
+    --light-bg: #f3f6f9;
+}
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: var(--blue-gradient);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-soa {
+    color: white !important;
+    font-weight: bold;
+    font-size: 2rem;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.login-wrapper {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main-card {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 20px 30px rgba(0, 121, 186, 0.2);
+    text-align: center;
+}
+
+h2, h3 {
+    color: var(--expedia-blue);
+    font-weight: 700;
+}
+
+h3 {
+    margin: auto;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.text-muted { color: #6c757d; font-size: 0.9rem; }
+.fw-bold { font-weight: bold; }
+
+.form-control {
+    border: 1px solid #dee2e6;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.form-label {
+    font-size: 0.85rem;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.btn-expedia {
+    background: var(--blue-gradient);
+    color: white;
+    font-weight: 600;
+    width: 100%;
+    display: block;
+    padding: 12px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-expedia:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+    box-shadow: 0 4px 15px rgba(0, 53, 128, 0.3);
+}
+
+.main-card-wide {
+    background: white;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 53, 128, 0.1);
+    margin-top: 20px;
+}
+
+.table-expedia {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.table-expedia thead th {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #eee;
+    color: #666;
+    font-size: 0.85rem;
+}
+
+.table-expedia tbody td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee;
+}
+
+hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+a { color: #0079ba; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.main-card-wide {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 53, 128, 0.1);
+    margin-top: 20px;
+}
+
+.flight-row {
+    background-color: white;
+    transition: transform 0.2s, background-color 0.2s;
+    border-bottom: 1px solid #eee;
+}
+
+.flight-row:hover {
+    background-color: #f0f7ff;
+    transform: scale(1.005);
+}
+
+.btn-expedia.btn-sm {
+    display: inline-block;
+    width: auto;
+    margin-top: 0;
+    padding: 8px 20px;
+    font-size: 0.85rem;
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label {
+    color: var(--expedia-blue);
+    opacity: 0.8;
+}
